@@ -1,0 +1,17 @@
+:root {
+  --bg-color: #050505;
+  --card-bg: #121212;
+  --text-main: #e0e0e0;
+  --neon-green: #39ff14;
+  --dark-green: #22990c;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', monospace;
+}
+
+a { text-decoration: none; color: inherit; }
